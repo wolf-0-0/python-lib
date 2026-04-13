@@ -1,0 +1,8 @@
+# python_lib/__init__.py                                                                                                                                                                        
+# Make key functions importable directly: from python_lib import read_csv, summarize                                                                                                            
+                                                                                                                                                                                                
+from .csv_utils import read_csv, summarize                                                                                                                                                       
+                                                                                                                                                                                                
+# Future scripts go here as you build them:                                                                                                                                                     
+# from .write_csv import write_csv                                                                                                                                                              
+# from .filter_sort import filter_rows, sort_rows   
